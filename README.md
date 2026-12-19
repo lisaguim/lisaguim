@@ -12,7 +12,7 @@ I'm a data enthusiast from Brazil, passionate about transforming raw data into r
 - 🎯 My goal is to use data and technology to build solutions that create real-world impact.
 - 📚 Always learning, experimenting, and turning concepts into practical projects.
 
-Portfolio Page: https://bit.ly/elisa-guimaraes
+<!-- Portfolio Page: https://bit.ly/elisa-guimaraes >
 
 
 
